@@ -1,210 +1,424 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Methusala%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20ML%20Student%20%7C%20Python%20Developer%20%7C%20Future%20AI%20Engineer&descAlignY=62&descSize=16"/>
+<!-- ======================= HERO ======================= -->
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Methusala+K+%F0%9F%91%8B;B.Tech+AI+%26+ML+Student+%40+Karunya;Python+Developer+%7C+MySQL+Enthusiast;Building+Real-World+AI+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=METHUSALA%20K&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20ENGINEER%20IN%20PROGRESS%20%E2%80%A2%20PYTHON%20DEVELOPER%20%E2%80%A2%20TECH%20ENTHUSIAST&descAlignY=62&descSize=15&animation=twinkling"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=850&lines=Hey+%F0%9F%91%8B+I'm+Methusala+K;B.Tech+AI+%26+ML+Student+%F0%9F%A4%96;Python+Developer+%F0%9F%90%8D;Machine+Learning+Explorer+%F0%9F%A7%A0;Building+Real-World+AI+Solutions+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving+%E2%86%BB%EF%B8%8F" alt="Typing Animation"/>
+
+<br><br>
+
+<a href="https://github.com/methusala-k">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/methusala-jeeva-947328378">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:methusala212@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=methusala-k&label=PROFILE+VIEWS&color=70A5FD&style=for-the-badge"/>
+
 </div>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=methusala-k&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views"/>
 
 ---
 
-## 🧑‍💻 About Me
+<!-- ======================= ABOUT ======================= -->
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+## 👨‍💻 `whoami`
+
+<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```python
-class Methusala:
-    def __init__(self):
-        self.name        = "Methusala K"
-        self.location    = "Hosur, Tamil Nadu, India"
-        self.email       = "methusala212@gmail.com"
-        self.degree      = "B.Tech CS (AI & ML) @ Karunya Institute"
-        self.batch       = "2025 – 2029"
+class MethusalaK:
 
-        self.stack = [
-            "Python", "MySQL",
-            "Database Management",
-            "Basics of AI & IoT"
-        ]
+    name = "Methusala K"
+    role = "AI & ML Student"
+    education = "B.Tech CSE (AI & ML)"
+    university = "Karunya Institute of Technology"
+    batch = "2025 - 2029"
 
-        self.currently_learning = [
-            "Machine Learning Algorithms",
-            "Deep Learning & Neural Networks",
-            "Oracle Cloud AI",
-            "Front-End Development"
-        ]
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Python Development",
+        "Data & Databases",
+        "Cloud AI",
+        "Web Development"
+    ]
 
-        self.languages_spoken = ["Tamil", "English", "Telugu"]
+    currently_learning = [
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Networks",
+        "Cloud AI",
+        "React"
+    ]
 
-        self.fun_fact = (
-            "I debug code the same way I solve life — "
-            "one error at a time 🐍"
-        )
+    mission = "Build intelligent solutions for real-world problems."
 
     def motto(self):
-        return "Build. Learn. Grow. Repeat. 🚀"
-
-me = Methusala()
-print(me.motto())
+        return "Learn → Build → Improve → Repeat 🚀"
 ```
 
 <br clear="right"/>
 
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Cloud & Platforms**
-
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Domains**
-
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-BF91F3?style=flat-square&logo=brain&logoColor=white)
-![IoT](https://img.shields.io/badge/Internet%20of%20Things-38BDAE?style=flat-square&logo=raspberrypi&logoColor=white)
-![Data](https://img.shields.io/badge/Database%20Management-70A5FD?style=flat-square&logo=databricks&logoColor=white)
+> 🧠 **I’m a Computer Science student specializing in AI & ML, focused on turning ideas into practical technology.**
 
 ---
 
-## 📊 GitHub Stats
+<!-- ======================= CURRENT FOCUS ======================= -->
 
-<div align="center">
-  <a href="https://github.com/methusala-k">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=methusala-k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats"/>
-  </a>
-  <a href="https://github.com/methusala-k">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=methusala-k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages"/>
-  </a>
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=methusala-k&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=methusala-k&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=methusala-k&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub Trophies"/>
-</div>
-
----
-
-## 💼 Projects
+## ⚡ Current Focus
 
 <div align="center">
 
-| 🚀 Project | 🛠️ Stack | ✨ Highlights |
-|:---|:---|:---|
-| [**Student Management System**](https://github.com/methusala-k) | Python, File Handling | Built a console-based system to store, retrieve & manage student records using Python file I/O; demonstrates clean CRUD logic |
-| [**Simple Database Application**](https://github.com/methusala-k) | MySQL | Designed and queried a relational database to manage user data; applied DDL/DML operations and basic normalization principles |
+|    🧠 AI / ML    | 🐍 Development |   ☁️ Cloud   |     🗄️ Data    |
+| :--------------: | :------------: | :----------: | :-------------: |
+| Machine Learning |     Python     | Oracle Cloud |      MySQL      |
+|   Deep Learning  |      React     |  AI Services |       SQL       |
+|  Neural Networks |    REST APIs   |  Deployment  | Database Design |
 
 </div>
 
 ---
 
-## 🎓 Certifications & Achievements
+<!-- ======================= TECH STACK ======================= -->
+
+## 🛠️ Tech Arsenal
+
+### 💻 Languages
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js&perline=5"/>
+
+</p>
+
+### 🤖 AI / Machine Learning
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pytorch&perline=4"/>
+
+</p>
+
+`Machine Learning` • `Scikit-learn` • `Neural Networks` • `TensorFlow` • `Data Preprocessing` • `Model Evaluation`
+
+### 🌐 Development
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,fastapi&perline=5"/>
+
+</p>
+
+### 🗄️ Data & Databases
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql&perline=5"/>
+
+</p>
+
+`SQL` • `CRUD` • `Database Design` • `Normalization` • `Data Management`
+
+### ⚙️ Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,oracle&perline=5"/>
+
+</p>
+
+---
+
+<!-- ======================= PROJECTS ======================= -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎓 Student Management System
+
+**Python • File Handling**
+
+A console-based application for managing student records.
+
+**Features**
+
+* Add students
+* View records
+* Search students
+* Delete records
+* Persistent file storage
+
+</td>
+
+<td width="50%">
+
+### 🏠 House Price Prediction
+
+**Python • Pandas • Scikit-learn**
+
+Machine learning project for predicting house prices from property features.
+
+**Workflow**
+
+* Data preprocessing
+* Feature selection
+* Model training
+* Evaluation
+* Prediction
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🚚 Smart Logistics Intelligence
+
+**React • Python • AI/ML**
+
+AI-oriented platform designed around logistics intelligence and accessibility analysis.
+
+**Focus**
+
+* Route intelligence
+* Logistics analysis
+* Accessibility insights
+* Data-driven decisions
+
+</td>
+
+<td width="50%">
+
+### 🗄️ Database Application
+
+**MySQL • SQL**
+
+Relational database application focused on structured data management.
+
+**Concepts**
+
+* DDL
+* DML
+* CRUD
+* Relationships
+* Normalization
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ======================= GITHUB STATS ======================= -->
+
+## 📊 GitHub Intelligence
 
 <div align="center">
 
-| 🏅 | Achievement | Details |
-|:---:|:---|:---|
-| 🐍 | **Python Essentials 1 & 2** | Cisco Networking Academy — Industry-recognized Python certification |
-| 🌐 | **Introduction to IoT** | Cisco — Foundations of Internet of Things technology |
-| 🤖 | **AI Bootcamp** | Karunya University — Hands-on AI concepts and applications |
-| 💻 | **Front End Development** | Infosys Springboard — HTML, CSS, and web fundamentals |
-| ☁️ | **Oracle Cloud AI Foundations** | Oracle — Cloud AI services and platform certification |
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=methusala-k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=70A5FD&icon_color=BF91F3&text_color=C9D1D9&border_radius=15"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=methusala-k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=70A5FD&text_color=C9D1D9&langs_count=8&border_radius=15"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=methusala-k&theme=tokyonight&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&border_radius=15"/>
 
 </div>
 
 ---
 
-## 🎓 Education
+<!-- ======================= ACTIVITY ======================= -->
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-| 🎓 Degree | 🏛️ Institution | 📅 Year | 🌟 Status |
-|:---|:---|:---|:---|
-| B.Tech, Computer Science (AI & ML) | Karunya Institute of Technology and Sciences | 2025 – 2029 | 🟢 Ongoing |
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=methusala-k&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE&area=true&hide_border=true&custom_title=Methusala's%20Contribution%20Graph"/>
 
 </div>
 
 ---
+
+<!-- ======================= TROPHIES ======================= -->
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=methusala-k&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8"/>
+
+</div>
+
+---
+
+<!-- ======================= SNAKE ======================= -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/methusala-k/methusala-k/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+<!-- ======================= CERTIFICATIONS ======================= -->
+
+## 🎓 Certifications
+
+<div align="center">
+
+| 🏅 Certification               | 🏢 Organization          |
+| :----------------------------- | :----------------------- |
+| 🐍 Python Essentials 1 & 2     | Cisco Networking Academy |
+| 🌐 Introduction to IoT         | Cisco                    |
+| 🤖 AI Bootcamp                 | Karunya Institute        |
+| 💻 Front-End Development       | Infosys Springboard      |
+| ☁️ Oracle Cloud AI Foundations | Oracle                   |
+
+</div>
+
+---
+
+<!-- ======================= ROADMAP ======================= -->
+
+## 🧭 AI Engineer Roadmap
+
+```text
+                         ┌─────────────────────┐
+                         │     AI ENGINEER     │
+                         └──────────┬──────────┘
+                                    │
+                         ┌──────────▼──────────┐
+                         │   AI APPLICATIONS   │
+                         └──────────┬──────────┘
+                                    │
+                 ┌──────────────────┴──────────────────┐
+                 │                                     │
+        ┌────────▼────────┐                   ┌────────▼────────┐
+        │  DEEP LEARNING  │                   │   CLOUD / MLOps │
+        └────────┬────────┘                   └────────┬────────┘
+                 │                                     │
+        ┌────────▼────────┐                   ┌────────▼────────┐
+        │ MACHINE LEARNING│                   │    DEPLOYMENT   │
+        └────────┬────────┘                   └────────┬────────┘
+                 │                                     │
+                 └──────────────────┬──────────────────┘
+                                    │
+                         ┌──────────▼──────────┐
+                         │      PYTHON         │
+                         └─────────────────────┘
+```
+
+---
+
+<!-- ======================= LEARNING ======================= -->
 
 ## 🌱 Currently Learning
 
-```
-Machine Learning
-  → Supervised & Unsupervised Algorithms
-  → Scikit-learn & Model Evaluation
+```text
+🤖 MACHINE LEARNING
+├── Supervised Learning
+├── Unsupervised Learning
+├── Feature Engineering
+├── Model Evaluation
+└── Scikit-learn
 
-Deep Learning
-  → Neural Networks & Backpropagation
-  → TensorFlow / Keras Basics
+🧠 DEEP LEARNING
+├── Neural Networks
+├── Backpropagation
+├── TensorFlow
+└── Keras
 
-Cloud AI
-  → Oracle Cloud AI Services
-  → AI Model Deployment
+☁️ CLOUD AI
+├── Oracle Cloud
+├── AI Services
+└── Model Deployment
 
-Front-End Development
-  → Responsive Design (HTML5, CSS3)
-  → JavaScript Fundamentals
+🌐 WEB DEVELOPMENT
+├── JavaScript
+├── React
+├── FastAPI
+└── API Integration
 
-Database Systems
-  → Advanced MySQL Queries
-  → Database Design & Normalization
+🗄️ DATABASES
+├── Advanced SQL
+├── Database Design
+├── Normalization
+└── Query Optimization
 ```
 
 ---
 
-## 🌐 Connect With Me
+<!-- ======================= GOALS ======================= -->
+
+## 🎯 2026 Mission
+
+```text
+[████████████████░░░░] 80%  Build 5+ strong projects
+
+[██████████████░░░░░░] 70%  Master ML fundamentals
+
+[███████████░░░░░░░░░] 55%  Learn Deep Learning
+
+[████████░░░░░░░░░░░░] 40%  Deploy AI applications
+
+[██████░░░░░░░░░░░░░░] 30%  Open Source Contributions
+```
+
+### 🚀 Long-Term Goal
+
+**Become an AI Engineer capable of designing, building and deploying intelligent systems that solve real-world problems.**
+
+---
+
+<!-- ======================= CONNECT ======================= -->
+
+## 🌐 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-methusala--jeeva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/methusala-jeeva-947328378)
-[![Gmail](https://img.shields.io/badge/Gmail-methusala212%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:methusala212@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-methusala--k-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/methusala-k)
+<a href="https://github.com/methusala-k">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/methusala-jeeva-947328378">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:methusala212@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
 <div align="center">
-  <i>"Every expert was once a beginner. Every pro was once an amateur. Keep building. 🚀"</i>
-</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+### 💡 Build. Break. Learn. Rebuild. 🚀
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=650&lines=Turning+curiosity+into+code.;Turning+code+into+projects.;Turning+projects+into+impact." alt="Footer Animation"/>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&animation=twinkling"/>
+
+</div>
